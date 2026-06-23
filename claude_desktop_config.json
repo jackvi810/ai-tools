@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "sqlite": {
+      "command": "uvx",
+      "args": [
+        "mcp-server-sqlite",
+        "--db-path",
+        "/Users/YOUR_USER/Documents/Nghien-AI/brand-identity/projects/ai-tools/demo_content_engine.db"
+      ]
+    }
+  }
+}
